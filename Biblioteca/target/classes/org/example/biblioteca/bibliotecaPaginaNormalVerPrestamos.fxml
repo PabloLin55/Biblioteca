@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.biblioteca.ControllerNormalVerPrestamos">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" text="PRÉSTAMOS ACTUALES" AnchorPane.topAnchor="14.0">
+         <font>
+            <Font name="System Bold Italic" size="24.0" />
+         </font>
+      </Label>
+      <ListView fx:id="listView" layoutX="14.0" layoutY="49.0" prefHeight="331.0" prefWidth="446.0" AnchorPane.bottomAnchor="14.0" />
+      <Button fx:id="botonVolver" layoutX="756.0" layoutY="14.0" mnemonicParsing="false" onAction="#volver" style="-fx-background-radius: 50;" text="&lt;-" />
+   </children>
+</AnchorPane>

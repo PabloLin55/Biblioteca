@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.biblioteca.ControllerAdministradorLibros">
+   <children>
+      <TextField fx:id="textFieldISBN" layoutX="299.0" layoutY="100.0" prefHeight="26.0" prefWidth="212.0" AnchorPane.bottomAnchor="273.6" />
+      <Label layoutX="227.0" layoutY="99.0" text="ISBN13:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="botonRegistrar" layoutX="373.0" layoutY="211.0" mnemonicParsing="false" onAction="#registrarLibro" text="Registrar" />
+      <TextField fx:id="textFieldTitulo" layoutX="299.0" layoutY="137.0" prefHeight="26.0" prefWidth="212.0" AnchorPane.bottomAnchor="236.6" />
+      <Label layoutX="240.0" layoutY="136.0" text="Título:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="textFieldAutor" layoutX="299.0" layoutY="174.0" prefHeight="26.0" prefWidth="212.0" AnchorPane.bottomAnchor="199.6" />
+      <Label layoutX="240.0" layoutY="173.0" text="Autor:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="botonVolver" layoutX="756.0" layoutY="14.0" mnemonicParsing="false" onAction="#volver" style="-fx-background-radius: 50;" text="&lt;-" />
+      <Label layoutX="24.0" layoutY="24.0" text="REGISTRAR LIBRO">
+         <font>
+            <Font name="System Bold Italic" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="mensajeFaltaNombre" layoutX="523.0" layoutY="141.0" textFill="#ef0000" />
+      <Label fx:id="mensajeFaltaAutor" layoutX="523.0" layoutY="178.0" textFill="#ef0000" />
+      <Label fx:id="mensajeISBNFormato" layoutX="523.0" layoutY="104.0" textFill="#ef0000" />
+      <Label fx:id="mensajeFaltaISBN" layoutX="523.0" layoutY="104.0" textFill="#ef0000" />
+      <HBox alignment="CENTER" layoutY="259.0" prefHeight="100.0" prefWidth="800.0">
+         <children>
+            <Label fx:id="mensajeRegistro" style="-fx-text-fill: lightgreen;">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

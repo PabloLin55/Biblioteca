@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.biblioteca.ControllerCrearCuenta">
+   <children>
+      <TextField fx:id="textFieldDNI" layoutX="294.0" layoutY="127.0" prefHeight="26.0" prefWidth="212.0" AnchorPane.bottomAnchor="246.6" />
+      <Label layoutX="89.0" layoutY="62.0" text="Bienvenido a la biblioteca Sosenberg">
+         <font>
+            <Font name="System Bold Italic" size="36.0" />
+         </font>
+      </Label>
+      <Label layoutX="143.0" layoutY="126.0" text="                     DNI:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="botonCrearCuenta" layoutX="357.0" layoutY="334.0" mnemonicParsing="false" onAction="#crearCuenta" text="Crear Cuenta" />
+      <TextField fx:id="textFieldNombreUsuario" layoutX="294.0" layoutY="164.0" prefHeight="26.0" prefWidth="212.0" AnchorPane.bottomAnchor="209.6" />
+      <Label layoutX="124.0" layoutY="163.0" text="Nombre de usuario:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="textFieldContrasena" layoutX="294.0" layoutY="241.0" prefHeight="26.0" prefWidth="212.0" AnchorPane.bottomAnchor="135.6" />
+      <Label layoutX="189.0" layoutY="237.0" text="Contraseña:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="textFieldEmail" layoutX="294.0" layoutY="201.0" prefHeight="26.0" prefWidth="212.0" AnchorPane.bottomAnchor="172.6" />
+      <Label layoutX="236.0" layoutY="200.0" text="Email:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="comboBoxTipo" layoutX="294.0" layoutY="277.0" prefWidth="150.0" AnchorPane.bottomAnchor="98.6" />
+      <Label layoutX="243.0" layoutY="275.0" text="Tipo:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="mensajeDNIFormato" layoutX="513.0" layoutY="131.0" textFill="#ef0000" />
+      <Label fx:id="mensajeFaltaTipo" layoutX="453.0" layoutY="280.0" textFill="#ef0000" />
+      <Label fx:id="mensajeFaltaNombre" layoutX="513.0" layoutY="168.0" textFill="#ef0000" />
+      <Label fx:id="mensajeFaltaEmail" layoutX="513.0" layoutY="205.0" textFill="#ef0000" />
+      <Label fx:id="mensajeFaltaContrasena" layoutX="513.0" layoutY="242.0" textFill="#ef0000" />
+      <Label fx:id="mensajeFaltaDNI" layoutX="513.0" layoutY="131.0" textFill="#ef0000" />
+      <Button fx:id="botonVolver" layoutX="756.0" layoutY="14.0" mnemonicParsing="false" onAction="#volver" style="-fx-background-radius: 50;" text="&lt;-" />
+   </children>
+</AnchorPane>
